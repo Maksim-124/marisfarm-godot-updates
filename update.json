@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "apkUrl": "https://github.com/Maksim-124/marisfarm-godot-updates/releases/download/v0.1.0/marisfarm-godot-0.1.0.apk",
+  "sha256": "a1282dfced3221b40ac61c8249fd310926b382bd46f4899b9d0b0746af0a4511",
+  "sizeBytes": 172849951,
+  "notes": "Первый релиз Marisfarm Godot 0.1.0: вертикальный срез (комбайн, склад, цех, прилавок, фургон, улучшения, помощник, сохранение), новая иконка, раздел «Обновления» в меню."
+}
